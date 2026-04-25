@@ -2,7 +2,6 @@
   "name": "lighthaven-bookings",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://raemon.github.com/fatebook-enriched",
   "dependencies": {
     "@floating-ui/react": "^0.26.16",
     "@headlessui/react": "^2.0.3",
